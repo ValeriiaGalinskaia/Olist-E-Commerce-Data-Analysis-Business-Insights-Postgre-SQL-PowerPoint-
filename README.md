@@ -1,4 +1,22 @@
 # Olist-E-Commerce-Data-Analysis-Business-Insights-Postgre-SQL-PowerPoint-
+🇷🇺 Описание проекта на русском языке (Russian Version)
+
+Комплексный SQL-анализ данных бразильского маркетплейса Olist с целью поиска точек роста бизнеса, оптимизации логистики и подготовки стратегических рекомендаций для менеджмента.
+
+📊 Ключевые результаты
+
+Финансы: Устойчивый рост выручки при стабильном среднем чеке ~$ 153.25.
+
+Логистика: 92% доставок выполняются в срок, однако 8% задержек снижают средний рейтинг заказа с 4.3 до 2.6 звезд.
+
+Товары: Категория beleza_saude (Красота и здоровье) — абсолютный лидер по выручке.
+
+География: 41% всех заказов маркетплейса сконцентрированы в штате Сан-Паулу (SP).
+
+🛠️ Стек
+
+PostgreSQL (SQL: CTE, оконные функции, DATE_TRUNC, сложные агрегации), PowerPoint.
+
 A comprehensive SQL-driven analysis of the Olist Brazilian E-Commerce dataset. This project evaluates revenue trends, logistic bottlenecks, product category performance, and customer satisfaction to deliver actionable strategic recommendations.
 
 📊 Key Findings & Business Impact
@@ -49,23 +67,7 @@ Cleaned non-representative partial months (boundary cut-offs) to ensure accurate
 
 📊 olist_business_presentation.pptx — Executive 5-slide presentation tailored for business stakeholders.
 
-🇷🇺 Описание проекта на русском языке (Russian Version)
 
-Комплексный SQL-анализ данных бразильского маркетплейса Olist с целью поиска точек роста бизнеса, оптимизации логистики и подготовки стратегических рекомендаций для менеджмента.
-
-📊 Ключевые результаты
-
-Финансы: Устойчивый рост выручки при стабильном среднем чеке ~$ 153.25.
-
-Логистика: 92% доставок выполняются в срок, однако 8% задержек снижают средний рейтинг заказа с 4.3 до 2.6 звезд.
-
-Товары: Категория beleza_saude (Красота и здоровье) — абсолютный лидер по выручке.
-
-География: 41% всех заказов маркетплейса сконцентрированы в штате Сан-Паулу (SP).
-
-🛠️ Стек
-
-PostgreSQL (SQL: CTE, оконные функции, DATE_TRUNC, сложные агрегации), PowerPoint.
 
 👤 Author / Valeriia Galinskaia
 
